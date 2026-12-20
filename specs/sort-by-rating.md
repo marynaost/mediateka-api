@@ -46,7 +46,11 @@ A user can see their list ordered by rating, so that the best or the worst rated
 - A sort by several fields that the client chooses.
 - The filter by type. It is a separate task in `ROADMAP.md`.
 
+## Decisions
+
+- The request uses `sort=rating` and `order=desc` or `order=asc`. Without `order`, the order is `desc`.
+- A `sort` or an `order` that is given twice, or with an empty value, returns 400, the same as `status`.
+
 ## Open questions
 
-- What are the names and the values of the sort and the direction in the request?
-- What happens when the sort or the direction is given twice, or with an empty value?
+None at the moment.

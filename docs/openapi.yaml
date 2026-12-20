@@ -177,6 +177,8 @@ paths:
       summary: List media items
       description: |
         Returns the current user's items page by page, newest first. A page after the last one has an empty `items` list. Unknown query parameters are ignored.
+
+        With `sort=rating`, items are ordered by rating: highest first by default, or lowest first with `order=asc`. Items without a rating come after all rated items in both directions. Items with the same rating, including the items without a rating, are newest first. The sort changes only the order: the same items are returned and counted.
       parameters:
         - name: status
           in: query
@@ -198,6 +200,18 @@ paths:
             minimum: 1
             maximum: 100
             default: 20
+        - name: sort
+          in: query
+          description: Sort the items by this field. Without it, the items are newest first.
+          schema:
+            type: string
+            enum: [rating]
+        - name: order
+          in: query
+          description: The sort direction. Allowed only together with `sort`. When omitted, the order is `desc`.
+          schema:
+            type: string
+            enum: [desc, asc]
       responses:
         "200":
           description: A page of items
@@ -206,7 +220,8 @@ paths:
               schema:
                 $ref: "#/components/schemas/MediaPage"
         "400":
-          description: A query parameter is not valid
+          description: |
+            A query parameter is not valid. This includes an unknown `sort` or `order`, `order` without `sort`, and a parameter that is empty or given more than once.
           content:
             application/json:
               schema:
