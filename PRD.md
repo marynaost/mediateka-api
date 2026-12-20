@@ -10,7 +10,7 @@ Each user is one person who keeps their own private list. This is a learning pro
 
 - Register, log in, log out and get the current user.
 - Add, view, change and delete media items.
-- List items page by page, newest first, with an optional status filter.
+- List items page by page, newest first, with an optional status filter and an optional sort by rating.
 
 ## Business rules
 
@@ -41,7 +41,7 @@ Each user is one person who keeps their own private list. This is a learning pro
 - Password reset and account deletion.
 - Completion dates entered by the user.
 - A history of repeated reading, watching or playing.
-- Search, sorting options and filters other than status. They may come later.
+- Search, sorting other than by rating, and filters other than status. They may come later.
 
 ## Open questions
 
