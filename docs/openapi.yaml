@@ -185,6 +185,11 @@ paths:
           description: Return only items with this status.
           schema:
             $ref: "#/components/schemas/MediaStatus"
+        - name: type
+          in: query
+          description: Return only items of this type.
+          schema:
+            $ref: "#/components/schemas/MediaType"
         - name: page
           in: query
           description: The page number.
@@ -221,7 +226,7 @@ paths:
                 $ref: "#/components/schemas/MediaPage"
         "400":
           description: |
-            A query parameter is not valid. This includes an unknown `sort` or `order`, `order` without `sort`, and a parameter that is empty or given more than once.
+            A query parameter is not valid. This includes an unknown `type`, `sort` or `order`, a `status` or `type` that is not in lower case, `order` without `sort`, and a parameter that is empty or given more than once.
           content:
             application/json:
               schema:
