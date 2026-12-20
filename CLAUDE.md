@@ -3,6 +3,7 @@
 ## Docs
 
 - `PRD.md`: product scope and business rules. Read it before you add or change a feature or a business rule, and before you report product behavior as a bug.
+- `ROADMAP.md`: planned tasks in priority order. Read it when you choose or start the next task.
 
 ## User isolation
 
