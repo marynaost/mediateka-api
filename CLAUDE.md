@@ -5,7 +5,7 @@
 - `PRD.md`: product scope and business rules. Read it before you add or change a feature or a business rule, and before you report product behavior as a bug.
 - `ROADMAP.md`: planned tasks in priority order. Read it when you choose or start the next task.
 - `specs/`: one specification per feature. Read the feature's file before you plan, implement, test or review that feature.
-- `docs/openapi.yaml`: the API description that `/docs` shows. Update it in the same change when you add, change or remove an endpoint, including its validation, responses and errors.
+- `docs/openapi.yaml`: the API description that `/docs` shows. Update it in the same change when you add, change or remove an endpoint, including its validation, responses and errors. `src/docs/openapi-routes.test.ts` fails when a route and the paths in this file do not match.
 
 ## User isolation
 

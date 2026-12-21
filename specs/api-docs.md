@@ -30,6 +30,7 @@ A developer can learn the whole API and try it from one page in the browser, wit
 
 - `README.md` mentions the `/docs` page.
 - The Docs section of `CLAUDE.md` has a line that says to update `docs/openapi.yaml` when an endpoint changes.
+- A test checks that the routes of the app and the paths in `docs/openapi.yaml` match: paths and methods.
 
 ## Edge cases
 
@@ -43,7 +44,7 @@ A developer can learn the whole API and try it from one page in the browser, wit
 - A download of the description file from the app. It is available in the repository.
 - Changes to the behavior of existing endpoints. A bug found while writing the description is reported to the user, not fixed.
 - Sorting by rating and the filter by type. They are separate tasks in `ROADMAP.md`, and each adds its own description.
-- An automatic check that the description matches the code. Accepted risk: if the `CLAUDE.md` rule is forgotten, the description goes stale unnoticed.
+- An automatic check of parameters, bodies and responses against the code. Accepted risk: if the `CLAUDE.md` rule is forgotten, they go stale unnoticed.
 - API versions, descriptions in other languages and a custom page design.
 
 ## Open questions
